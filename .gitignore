@@ -1,0 +1,14 @@
+# Foundry
+out/
+cache/
+broadcast/
+
+# Libraries
+lib/
+
+# Lock & build
+foundry.lock
+
+# Env
+.env
+
