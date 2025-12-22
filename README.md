@@ -1,66 +1,11 @@
-## Foundry
+> forge build 
 
-**Foundry is a blazing fast, portable and modular toolkit for Ethereum application development written in Rust.**
+<img width="842" height="161" alt="image" src="https://github.com/user-attachments/assets/6f522f70-24c9-4917-9502-e0da7daf62e2" />
 
-Foundry consists of:
+> forge test -vvv 
 
-- **Forge**: Ethereum testing framework (like Truffle, Hardhat and DappTools).
-- **Cast**: Swiss army knife for interacting with EVM smart contracts, sending transactions and getting chain data.
-- **Anvil**: Local Ethereum node, akin to Ganache, Hardhat Network.
-- **Chisel**: Fast, utilitarian, and verbose solidity REPL.
+<img width="958" height="336" alt="image" src="https://github.com/user-attachments/assets/ad877c63-39ff-4cf2-b98d-016f65a04cf7" />
 
-## Documentation
+> forge script script/DeployVestingWallet.s.sol:DeployVestingWallet   --rpc-url http://127.0.0.1:8545   --broadcast   -vvvv
 
-https://book.getfoundry.sh/
-
-## Usage
-
-### Build
-
-```shell
-$ forge build
-```
-
-### Test
-
-```shell
-$ forge test
-```
-
-### Format
-
-```shell
-$ forge fmt
-```
-
-### Gas Snapshots
-
-```shell
-$ forge snapshot
-```
-
-### Anvil
-
-```shell
-$ anvil
-```
-
-### Deploy
-
-```shell
-$ forge script script/Counter.s.sol:CounterScript --rpc-url <your_rpc_url> --private-key <your_private_key>
-```
-
-### Cast
-
-```shell
-$ cast <subcommand>
-```
-
-### Help
-
-```shell
-$ forge --help
-$ anvil --help
-$ cast --help
-```
+<img width="1917" height="1036" alt="image" src="https://github.com/user-attachments/assets/cc446e0c-b099-4cba-b8dd-07d83d4a972c" />
