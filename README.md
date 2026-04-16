@@ -36,6 +36,7 @@ Ce projet implémente :
 - OpenZeppelin
 
 ---
+## Démonstration
 
 ### Compilation
 
@@ -60,3 +61,4 @@ Ce projet implémente :
 Smart contracts fonctionnels
 Tests validés
 Déploiement automatisé avec Foundry
+
